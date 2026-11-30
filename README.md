@@ -26,7 +26,7 @@ A única credencial é o token OAuth emitido depois do login do próprio usuári
 
 ## Quem pode usar
 
-Clientes Nvoip no Plano Pro com a permissão MCP ligada no Painel e revendedores nos Tiers IV, V e VI, sempre na própria conta.
+Qualquer cliente Nvoip com a permissão MCP ligada no Painel, sempre na própria conta. No plano Free, só consultas e a visão simplificada da própria conta, com cota de 100 chamadas por mês. O Plano PRO (ou o Tier IV, para revendas) libera relatórios, ligações, gravações, conversas, chamados, fluxos e automações. Clientes de revenda seguem o Tier do revendedor.
 
 ## Uso manual no Grok Build
 
