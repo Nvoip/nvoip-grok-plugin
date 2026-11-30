@@ -1,0 +1,20 @@
+{
+  "name": "nvoip",
+  "version": "1.2.0",
+  "description": "Consulte sua operação Nvoip (ligações, atendimentos por canal, atendentes, números, ramais e pagamentos) e, com confirmação, abra chamados com o suporte e gerencie a agenda. Login OAuth com a sua conta Nvoip.",
+  "author": {
+    "name": "Nvoip",
+    "url": "https://www.nvoip.com.br/"
+  },
+  "homepage": "https://www.nvoip.com.br/mcp-server/",
+  "repository": "https://github.com/Nvoip/nvoip-grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "nvoip",
+    "nvoip mcp",
+    "nvoip telefonia",
+    "nvoip atendimento",
+    "painel nvoip"
+  ],
+  "logo": "assets/logo.png"
+}
